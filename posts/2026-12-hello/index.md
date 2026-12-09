@@ -3,7 +3,6 @@ title: "Starting from scratch"
 date: 2026-12-15
 categories: [notes]
 description: "What this blog is for, and the first thing I'm building."
-draft: true
 ---
 
 Over the next year I'm going to build neural networks from first principles,
@@ -12,7 +11,7 @@ along the way.
 
 Each post will be about one concrete thing I built: what I expected, what
 actually happened, and the bug that took longest to find. All the code will
-be on [GitHub](https://github.com/YOUR-USERNAME).
+be on [GitHub](https://github.com/javierahermosa).
 
 First up: **micrograd**, a tiny autograd engine. The core idea fits in one
 line, the chain rule:
