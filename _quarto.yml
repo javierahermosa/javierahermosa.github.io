@@ -3,9 +3,9 @@ project:
   output-dir: _site
 
 website:
-  title: "Your Name"
+  title: "Javiera Guedes"
   description: "Notes on building and training neural networks, from scratch."
-  site-url: "https://YOUR-USERNAME.github.io"
+  site-url: "https://javierahermosa.github.io"
   navbar:
     right:
       - text: "Blog"
@@ -13,9 +13,9 @@ website:
       - text: "About"
         href: about.qmd
       - icon: github
-        href: https://github.com/YOUR-USERNAME
+        href: https://github.com/javierahermosa
       - icon: linkedin
-        href: https://www.linkedin.com/in/YOUR-LINKEDIN
+        href: https://www.linkedin.com/in/javieraguedes
       - icon: rss
         href: index.xml
 
