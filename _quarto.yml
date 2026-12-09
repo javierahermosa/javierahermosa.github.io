@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Your Name"
+  description: "Notes on building and training neural networks, from scratch."
+  site-url: "https://YOUR-USERNAME.github.io"
+  navbar:
+    right:
+      - text: "Blog"
+        href: index.qmd
+      - text: "About"
+        href: about.qmd
+      - icon: github
+        href: https://github.com/YOUR-USERNAME
+      - icon: linkedin
+        href: https://www.linkedin.com/in/YOUR-LINKEDIN
+      - icon: rss
+        href: index.xml
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-copy: true
+    highlight-style: github
+    html-math-method: katex
+
+# Posts are written in plain Markdown, so nothing is executed when the site builds.
+execute:
+  freeze: auto

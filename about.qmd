@@ -1,0 +1,25 @@
+---
+title: "About"
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/YOUR-USERNAME
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/YOUR-LINKEDIN
+    - icon: envelope
+      text: Email
+      href: mailto:YOUR-EMAIL
+---
+
+I'm a software engineer in Zurich working toward ML research engineering.
+In 2027 I'm building language models from scratch, training them at small scale,
+and writing up what I learn here.
+
+I also founded [Elevate Tech](https://elevate-tech.ch), a Zurich non-profit for
+inclusion in AI and tech, where I run hands-on workshops.
+
+**Currently:** working through neural networks from first principles
+(micrograd → GPT), then Stanford CS336.

@@ -1,0 +1,10 @@
+/* Comfortable reading width for posts */
+main.content {
+  max-width: 760px;
+}
+
+/* Slightly larger body text */
+body {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
